@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "锂电池招投标商机查询"
+display_name_en: "Lithium Battery Tender Opportunity Search"
+short_description: "发现锂电池采购线索并按原文核验"
+description: "查询锂电池采购公告，区分锂电池供货与配套服务；默认全国近30天第1页、每页10条，分析默认近6个月且最多5页样本。"
+default_prompt: "使用 $lithium-battery-procurement-radar 查找锂电池招采线索，按公告核验规格和采购范围。"
+examples_zh:
+  - "查全国近30天锂电池采购公告，先看第1页。"
+  - "查江苏储能锂电池项目，区分锂电池供货、配套设备与服务。"
+  - "分析近6个月锂电池采购公告的地区分布，说明样本范围和限制。"
+examples_en:
+  - "Find nationwide lithium battery procurement notices from the past 30 days, starting with page one."
+  - "Find energy storage lithium battery projects in Jiangsu, distinguishing lithium battery supply, ancillary equipment and services."
+  - "Analyze the regional distribution of lithium battery procurement notices over six months, stating sample limits."
+interface:
+  display_name: "锂电池招投标商机查询"
+  short_description: "发现锂电池采购线索并按原文核验"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $lithium-battery-procurement-radar 查找锂电池招采线索。"
